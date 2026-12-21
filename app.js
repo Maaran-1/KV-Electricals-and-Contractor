@@ -174,6 +174,10 @@
     const topPx = Math.max(0, annH - window.scrollY);
     nav.style.top = `${topPx}px`;
     nav.classList.toggle('scrolled', window.scrollY > annH + 10);
+    const ribbon = document.getElementById('hiringRibbon');
+    if (ribbon && ribbon.offsetHeight > 0) {
+      document.documentElement.style.setProperty('--ribbon-h', `${ribbon.offsetHeight}px`);
+    }
   }
   window.addEventListener('scroll', updateNavOffset, { passive: true });
   window.addEventListener('resize', updateNavOffset, { passive: true });

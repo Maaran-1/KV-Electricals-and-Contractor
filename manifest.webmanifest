@@ -1,0 +1,22 @@
+{
+  "name": "K V Electricals Contractor",
+  "short_name": "KV Electricals",
+  "description": "Licensed electrical contractor in Kovilpatti, Thoothukudi & Tamil Nadu. House wiring, solar, industrial, EB connection, CCTV & smart home.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#070710",
+  "theme_color": "#070710",
+  "lang": "ta",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

@@ -2180,3 +2180,62 @@ img{
   }
   .rv,.rv-l,.rv-r{opacity:1!important;transform:none!important}
 }
+
+/* ═══════════════════════════════
+   RESPONSIVE NAV & BOTTOM BAR FIXES
+═══════════════════════════════ */
+.nav-wrap{
+  gap:16px;
+}
+.nav-links{
+  flex-shrink:1;
+  min-width:0;
+}
+.nav-links a{
+  white-space:nowrap;
+  padding:8px 10px;
+  font-size:13px;
+}
+.nav-right{
+  flex-shrink:0;
+  gap:8px;
+}
+.nav-hire-btn{
+  white-space:nowrap;
+}
+@media(max-width:1360px){
+  .nav-wrap{padding:14px 20px;gap:10px}
+  .logo-name{font-size:15px}
+  .nav-right .btn-ghost.btn-sm{display:none}
+  .nav-links li:has(a[href="#hiring"]){display:none}
+  .nav-links a{padding:7px 8px;font-size:12.5px}
+}
+@media(max-width:1180px){
+  .nav-links{display:none}
+  .ham{display:flex}
+}
+@media(max-width:768px){
+  .nav-wrap{padding:10px 14px;gap:8px}
+  .logo-link{min-width:0;flex:1;gap:8px}
+  .logo-wordmark{min-width:0;overflow:hidden}
+  .logo-name{font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .logo-svg-wrap{width:34px;height:34px}
+  .logo-svg-wrap svg{width:34px;height:34px}
+  .lang-pill{padding:2px}
+  .lang-b{padding:5px 9px;font-size:11px}
+  .nav-right{gap:6px;flex-shrink:0}
+  .ham{padding:7px;flex-shrink:0}
+  .mobile-action-bar{
+    bottom:calc(var(--ribbon-h, 74px) + 10px);
+  }
+  .wa-float{
+    bottom:calc(var(--ribbon-h, 74px) + 84px);
+    right:14px;
+  }
+  body{
+    padding-bottom:calc(var(--ribbon-h, 74px) + 96px);
+  }
+}
+
+.showcase-card picture{display:block;width:100%}
+
