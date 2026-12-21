@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# Replace https://YOUR-DOMAIN.com with your live production domain
-Sitemap: https://YOUR-DOMAIN.com/sitemap.xml
+Sitemap: https://k-v-electricals-contractor-website.vercel.app/sitemap.xml
